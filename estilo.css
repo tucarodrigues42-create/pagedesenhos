@@ -136,3 +136,8 @@ figcaption{font-size:13px;right:10px;bottom:10px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 .nb{white-space:nowrap}
 @media(max-width:899px){html{scroll-padding-bottom:96px}}
+.abre{position:relative}
+.marca{position:absolute;z-index:2;top:28px;left:max(20px,calc((100vw - 1180px)/2 + 20px));font:800 24px/1 Grandstander,"Trebuchet MS",sans-serif}
+.nome{font:800 22px/1.2 Grandstander,"Trebuchet MS",sans-serif}
+@media(min-width:761px){.marca br{display:none}.abre .txt{padding-top:84px}}
+@media(max-width:760px){.marca{top:16px;left:16px;font-size:19px}}

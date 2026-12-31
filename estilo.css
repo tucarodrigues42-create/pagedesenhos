@@ -91,9 +91,8 @@ aside a{display:inline-block;padding:10px 0;font-weight:700}
 .fim img{width:100%;margin-top:clamp(40px,5vw,72px);min-height:120px;object-fit:cover}
 .fim .btn{margin-top:26px}
 footer{background:var(--azul);color:#fff;font-size:15px;padding:36px 0 110px}
-footer p+p{margin-top:14px}
+footer p+p{margin-top:6px}
 footer p{max-width:90ch}
-mark{background:var(--ouro);color:var(--azul);padding:0 4px}
 
 .barra{position:fixed;inset:auto 0 0;background:#fff;border-top:2px solid var(--azul);padding:10px 16px calc(12px + env(safe-area-inset-bottom));display:flex;justify-content:space-between;align-items:center;gap:12px;z-index:5}
 .barra[hidden]{display:none}
